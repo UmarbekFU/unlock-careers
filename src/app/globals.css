@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400;1,9..40,500&display=swap');
+
+:root {
+  --brand-primary: #F37920;
+  --brand-dark: #D96A1A;
+  --brand-light: #FFAD6B;
+  --brand-muted: #FEF3E8;
+  --bg-cream: #FEFBF6;
+  --bg-card: #FFFFFF;
+  --text-primary: #1F2937;
+  --text-secondary: #4B5563;
+  --text-muted: #6B7280;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--text-primary);
+  background-color: var(--bg-cream);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.careers-page {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* ===== FOCUS STATES ===== */
+*:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ===== TEXT SELECTION ===== */
+::selection {
+  background-color: var(--brand-light);
+  color: var(--text-primary);
+}
+
+/* ===== INTERACTIVE TRANSITIONS ===== */
+a, button {
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+/* ===== BUTTON STYLES ===== */
+.btn-primary {
+  @apply bg-brand text-white px-6 py-3 rounded-full font-semibold hover:bg-brand-dark transition-colors;
+}
+
+.btn-secondary {
+  @apply bg-white px-6 py-3 rounded-full font-semibold border-2 border-gray-200 hover:border-brand hover:text-brand transition-colors;
+  color: #1F2937;
+}
+
+/* ===== SECTION SPACING ===== */
+.section-padding {
+  @apply py-20 md:py-28;
+}
+
+/* ===== CONTAINER ===== */
+.container-main {
+  @apply max-w-6xl mx-auto px-6;
+}
+
+/* ===== SCROLLING ANIMATION ===== */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-scroll {
+  animation: scroll 30s linear infinite;
+}
+
+/* ===== LINE CLAMP ===== */
+.line-clamp-1 {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

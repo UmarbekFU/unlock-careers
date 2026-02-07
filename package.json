@@ -1,0 +1,27 @@
+{
+  "name": "unlock-careers",
+  "version": "1.0.0",
+  "description": "UNLOCK Admissions Careers Page",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.3.0",
+    "lucide-react": "^0.563.0",
+    "motion": "^12.29.2",
+    "next": "^14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.23",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.0"
+  }
+}
